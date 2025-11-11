@@ -13,8 +13,15 @@ export class CarsDataService {
 
   getCars():Observable<any>{
     return this._httpClient.get("https://myfakeapi.com/api/cars/").pipe(
-    map((response: any) => response.cars.slice(0, 4))
+    map((response: any) => response.cars.slice(0,4))
     );}
 
+  getAllCars():Observable<any>{
+    return this._httpClient.get("https://myfakeapi.com/api/cars/");
+  }
+
+  getCarById(id:number):Observable<any>{
+    return this._httpClient.get(`https://myfakeapi.com/api/cars/${id}`);
+  }
 
 }

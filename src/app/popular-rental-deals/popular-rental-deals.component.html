@@ -58,10 +58,13 @@
               </div>
             </div>
             <div class="text-center">
-              <button class="btn rent-btn" [disabled]="!car.availability">
+              <a [routerLink]="['/car-details',car.id]" class="btn rent-btn">Rent Now
+                <i class="bi bi-arrow-right"></i>
+              </a>
+              <!-- <button class="btn rent-btn" [disabled]="!car.availability">
                 {{ car.availability ? 'Rent Now' : 'Not Available' }}
                 <i class="bi bi-arrow-right"></i>
-              </button>
+              </button> -->
             </div>
 
         <!-- <div class="car-details mt-2">
@@ -79,7 +82,7 @@
       <div class="col-12 text-center">
         <div class="last">
         <button class="btn btn-outline-secondary btn-custom"
-          routerLink="/Cars/src/app/allcars/allcars.component.html">Show all vehicles
+          [routerLink]="">Show all vehicles
           <img src="../../assets/images/arrow-right.png" alt="Arrow Right">
         </button>
         </div>

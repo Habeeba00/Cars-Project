@@ -1,1 +1,77 @@
-<p>allcars works!</p>
+<section class="AllCars-container">
+  <div class="container">
+
+        <div class="row">
+          <div class="col-12 text-center mb-4">
+          <span class="badge text-primary px-4 py-2 mb-3">popular RENTAL DEALS</span>
+          <h1 class="display-5 fw-bold sec-text">Most popular cars rental deals</h1>
+          </div>
+        </div>
+
+    <div class="row align-items-center py-5">
+        <div class="col-lg-3" *ngFor="let car of Cars; let i = index">
+        <div class="car-card">
+          <div class="car-image-wrapper">
+            <img [src]="getCarImage(i)" [alt]="car.car + ' ' + car.car_model" class="car-image">
+          </div>
+
+          <div class="car-info">
+            <h3 class="car-name">{{ car.car }} {{ car.car_model }}</h3>
+
+            <div class="rating">
+              <img  src="../../assets/images/Star 1.png" alt="star" class="star">
+              <span class="rating-score fw-bold">4.5</span>
+              <span class="rating-reviews text-muted">(2,000 reviews)</span>
+            </div>
+
+            <div class="car-specs">
+              <div class="spec-item">
+              <img  src="../../assets/images/user.png" alt="user" class="user">
+                <span>4 Passengers</span>
+              </div>
+              <div class="spec-item">
+              <img  src="../../assets/images/o2DSev.tif_1_.png" alt="auto" class="auto">
+                <span>Auto</span>
+              </div>
+              <div class="spec-item">
+              <img  src="../../assets/images/d8wxke_2_.png" alt="air" class="air">
+                <span>Air Conditioning</span>
+              </div>
+              <div class="spec-item">
+              <img  src="../../assets/images/Frame.png" alt="doors" class="doors">
+                <span>4 Doors</span>
+              </div>
+            </div>
+
+            <div class="car-footer">
+              <div class="price-section">
+                <span class="price-label">Price</span>
+                <span class="price">{{ car.price }}<span class="price-period">/day</span></span>
+              </div>
+            </div>
+            <div class="text-center">
+              <button class="btn rent-btn" [disabled]="!car.availability">
+                {{ car.availability ? 'Rent Now' : 'Not Available' }}
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+
+
+          </div>
+        </div>
+    </div>
+
+
+    <div class="row align-items-center py-5">
+      <div class="col-12 text-center">
+        <div class="last">
+        <button class="btn btn-outline-secondary btn-custom"
+          routerLink="/Cars/src/app/allcars/allcars.component.html">Show all vehicles
+          <img src="../../assets/images/arrow-right.png" alt="Arrow Right">
+        </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>

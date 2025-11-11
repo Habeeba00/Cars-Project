@@ -1,0 +1,91 @@
+<section class="car-details-container py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <div class="car-image-wrapper">
+          <img
+            src="../../assets/images/Vector.png"
+            alt="background"
+            class="triangle-bg"
+          />
+          <img
+            src="../../assets/images/Audi 11.png"
+            alt="Audi"
+            class="car-image"
+          />
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="content-wrapper">
+          <span class="section-badge">Why Choose Us</span>
+          <p class="section-title">
+            We offer the best experience with our rental deals
+          </p>
+        </div>
+
+        <div class="details-section" *ngIf="carDetails">
+          <div class="car-info">
+            <h3 class="car-name">
+              {{ carDetails.Car.car }} {{ carDetails.Car.car_model }}
+            </h3>
+          </div>
+
+          <div class="car-details mt-2">
+            <p>{{ carDetails.Car.car_model_year }}</p>
+            <p>{{ carDetails.Car.car_color }}</p>
+          </div>
+
+          <div class="car-specs">
+            <div class="spec-item">
+              <img src="../../assets/images/user.png" alt="user" class="user" />
+              <span>4 Passengers</span>
+            </div>
+            <div class="spec-item">
+              <img
+                src="../../assets/images/o2DSev.tif_1_.png"
+                alt="auto"
+                class="auto"
+              />
+              <span>Auto</span>
+            </div>
+            <div class="spec-item">
+              <img
+                src="../../assets/images/d8wxke_2_.png"
+                alt="air"
+                class="air"
+              />
+              <span>Air Conditioning</span>
+            </div>
+            <div class="spec-item">
+              <img
+                src="../../assets/images/Frame.png"
+                alt="doors"
+                class="doors"
+              />
+              <span>4 Doors</span>
+            </div>
+          </div>
+          <div class="car-footer">
+            <div class="price-section">
+              <span class="price-label">Price:</span>
+              <span class="price"
+                >{{ carDetails.Car.price
+                }}<span class="price-period">/day</span></span
+              >
+            </div>
+            <div class="car-footer">
+              <div class="price-section">
+                <span class="price-label">Model:</span>
+                <span class="Model">{{ carDetails.Car.car_vin }}</span>
+              </div>
+            </div>
+              <span class="rent-status">
+                {{ carDetails.Car.availability ? 'Rent Now' : 'Not Available' }}
+              </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
