@@ -1,0 +1,196 @@
+.AllCars-container {
+  background-color: #f8f9fa;
+  padding: 60px 20px;
+}
+
+.badge {
+  background-color: #e7f3ff !important;
+  color: #1572D3;
+  width: 226px;
+  height: 42px;
+  border-radius: 8px;
+  padding: 16px 32px;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 150%;
+  text-transform: uppercase;
+}
+
+
+.sec-text{
+  height: 26px;
+  font-size: 38px;
+  line-height: 130%;
+  font-weight: 500;
+  color: #333333;
+}
+
+.car-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+.car-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+.car-image-wrapper {
+  width: 100%;
+  height: 180px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.car-image {
+  width: 100%;
+object-fit: contain;
+}
+.car-info {
+  padding: 20px;
+}
+.car-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 10px;
+}
+
+.rating{
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 5px;
+}
+
+.star{
+  width: 16px;
+  height: 16px;
+}
+.rating-score{
+  font-size: 12px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.rating-reviews{
+  font-size: 12px;
+  color: #808080;
+}
+.spec-item img{
+  width: 16px;
+  height: 16px;
+}
+
+
+
+.price-section {
+  display: flex;
+  align-items: baseline;
+  gap: 100px;
+}
+
+.price-label {
+  font-size: 14px;
+  color: #595959;
+  font-weight: 400;
+  text-transform:capitalize;
+  letter-spacing: 0.5px;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 600;
+  color:#292929;
+}
+
+.price-period {
+  font-size: 16px;
+  font-weight: 400;
+  color: #9C9C9C;
+}
+
+.rent-btn {
+  background-color: #1572D3;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  width: 200px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+.rent-btn:disabled {
+  background-color: #e9ecef;
+  border-color: #e9ecef;
+  color: #6c757d;
+  cursor: not-allowed;
+}
+
+.car-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 15px 0;
+  border-top: 1px solid #e9ecef;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.spec-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #959595;
+}
+
+
+.btn-custom {
+  width: 216px;
+  height: 48px;
+  padding: 8px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #E0E0E0;
+  background-color: #ffffff;
+  color: #4E4E4E;
+  font-weight: 500;
+  gap: 1px;
+}
+
+.btn-custom:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px #2B8EEB;
+}
+.btn-custom:hover {
+  transform: translateX(5px);
+}
+
+.last img{
+  width:20px;
+  height:20px;
+  color:#4E4E4E;
+}
+
+
+
+
+
+
+
+
+
